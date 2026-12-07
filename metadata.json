@@ -1,0 +1,6 @@
+{
+  "name": "MICSS — Manufacturing Intelligence & Corporate Simulation System",
+  "description": "Web-based enterprise reconstruction of the Management Interactive Case Study Simulator (MICSS) featuring Marketing, Production, Purchasing, Finance, and interactive simulation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
